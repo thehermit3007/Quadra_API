@@ -1,12 +1,12 @@
 {
   "status": "success",
-  "timestamp": "2026-12-31T19:14:14Z",
+  "timestamp": "2027-01-01T01:00:27Z",
   "base_currency": "USD/EUR/USDT",
   "target_currency": "BS / VES",
   "rates": {
     "USD": "950.77040000",
     "EUR": "1009.71816480",
-    "USDT": "1115.67"
+    "USDT": "1117.18"
   },
   "cache_info": {
     "bcv_source": "live_updated"
